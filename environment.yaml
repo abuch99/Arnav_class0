@@ -1,0 +1,9 @@
+name: day0_chatbot
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - pandas
+  - pip
+  - pip:
+      - requests
